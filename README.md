@@ -1,82 +1,73 @@
-
 <h1 align="center">👋 Hey there, I'm Anderson Souza!</h1>
 
-<h3 align="center">
-  💻 IT Student | Aspiring Software Developer
-</h3>
+<h3 align="center">IT Student · IT Technician · Aspiring Software Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Learning+something+new+every+day;Building+projects+and+growing+as+a+developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3000&amp;pause=1400&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=530&amp;lines=Building+a+local+voice+assistant;Making+a+puzzle+game+with+Godot;Learning+to+explain+the+code+I+use" alt="Learning software development through local AI and game design" />
 </p>
 
----
+My background is in IT support and computer networking. Now I’m learning to build software, from web apps to a voice assistant that runs on my own PC. I’m looking for my first opportunity in software development.
 
-### 🚀 About Me
+## 🛠️ What I’m building
 
-- 🎓 Technical background in Information Technology
-- 💻 Interested in software development and web technologies
-- 🌱 Always learning and improving my programming skills
-- 🧩 I enjoy exploring new technologies and building projects
-- 🎯 Working towards my first opportunity in the tech industry
-- ☕ Planning to explore Java and Kotlin
+### [Akari](https://github.com/IAndsunI/Akari) · Local voice assistant for Windows
 
----
+I want to be able to say “open the calculator” and know it worked. **How can Akari tell whether the window actually opened?**
 
-### 🛠️ Languages & Technologies
+I’m learning how Whisper turns speech into text, how Python routes a request, and how to check the result in Windows. I’m also exploring SQLite for local memory and Qwen for conversation.
+
+[Explore the project map](https://github.com/IAndsunI/Akari/blob/main/Akari.md) · [See what’s been tested](https://github.com/IAndsunI/Akari/blob/main/Validacao/Resultados.md)
+
+### 🧩 Offline puzzle game · Godot and GDScript
+
+I’m building a mobile puzzle game where players swap tiles to reveal pixel art. I’m learning how to handle drag gestures, save progress locally, and design a first level that teaches the rules through play.
+
+## 💻 Languages & tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,php,mysql,python,java,kotlin,git,github&theme=dark" alt="Technologies" />
+  <strong>Local AI, automation &amp; game development</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=py,sqlite,powershell,windows,godot&amp;theme=dark" alt="Python, SQLite, PowerShell, Windows and Godot" />
 </p>
 
-### 📚 My Learning Journey
+<p align="center">
+  <strong>Web development &amp; databases</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,php,mysql&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Node.js, PHP and MySQL" />
+</p>
 
-- 🌐 **Web Development:** HTML, CSS, JavaScript and TypeScript
-- 🟢 **Runtime Environment:** Node.js
-- 🐘 **Backend Development:** PHP
-- 🗄️ **Database:** MySQL
-- 🐍 **Exploring:** Python
-- ☕ **Future Learning Goals:** Java and Kotlin
+<p align="center">
+  <strong>Version control, editing &amp; documentation</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,obsidian,md&amp;theme=dark" alt="Git, GitHub, VS Code, Obsidian and Markdown" />
+</p>
 
----
+## 📚 How I learn
 
-### 📊 GitHub Statistics
+I start with an idea and decide what a good result should look like. I use Codex to help write code, explore alternatives, and find bugs. Then I test the result and use Obsidian to connect the decisions behind it.
 
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=IAndsunI&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Anderson's GitHub Stats" />
+My goal is to explain each feature in my own words, including what I designed, where AI helped, and how I checked the result.
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IAndsunI&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages" />
-</div>
+<p align="center">
+  <strong>Next on my study list · Java &amp; Kotlin</strong><br/><br/>
+  <img height="36" src="https://skillicons.dev/icons?i=java,kotlin&amp;theme=dark" alt="Java and Kotlin are next on my study list" />
+</p>
 
----
+## 📈 GitHub activity
 
-### 🔥 Contribution Streak
+<p align="center">
+  <a href="https://github.com/IAndsunI?tab=repositories">Browse my public repositories</a>
+</p>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=IAndsunI&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
 </div>
 
----
-
-### 📈 Contribution Activity
-
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=IAndsunI&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity Graph" />
 </div>
 
----
-
-### 🌐 Connect With Me
+## 🌐 Connect with me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/souzaandersoni">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</p>
-
----
-
-<p align="center">
-  💙 Thanks for visiting my profile!
-  <br/>
-  ⭐ Feel free to explore my repositories.
 </p>
